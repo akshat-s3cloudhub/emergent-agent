@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Check, ArrowRight, ChevronDown, ChevronUp, Cloud, Database, Server, Shield, Zap, Award } from 'lucide-react';
+import SEOHead from '@/components/SEOHead';
 
 const AzureMigrationPage = () => {
   const [openFaq, setOpenFaq] = useState(null);
