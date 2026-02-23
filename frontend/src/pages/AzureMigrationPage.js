@@ -111,6 +111,11 @@ const AzureMigrationPage = () => {
 
   return (
     <div className="min-h-screen bg-white">
+      <SEOHead 
+        title="Azure Cloud Migration Services: Modernize Retail Legacy Systems | CCIT"
+        description="Transform your retail operations with CCIT's Azure Cloud Migration Services. Achieve 50% faster migrations and 20% cost savings. Microsoft Gold Partner for Storage, SQL, SAP migration to Azure."
+        keywords="Azure Cloud Migration Services, Storage migration to Azure, SQL Server Azure migration, SAP migration to Azure, Application migration Azure, Retail cloud migration, Microsoft Gold Cloud Partner, Azure cloud optimization, Lift and shift Azure migration"
+      />
       {/* Hero Section */}
       <section 
         className="relative bg-gradient-to-br from-blue-900 via-blue-800 to-blue-900 text-white py-20 lg:py-32 overflow-hidden"
