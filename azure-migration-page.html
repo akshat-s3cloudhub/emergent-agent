@@ -1,0 +1,1321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Azure Cloud Migration Services: Modernize Retail Legacy Systems | CCIT</title>
+    <meta name="description" content="Transform your retail operations with CCIT's Azure Cloud Migration Services. Achieve 50% faster migrations and 20% cost savings. Microsoft Gold Partner for Storage, SQL, SAP migration to Azure.">
+    <meta name="keywords" content="Azure Cloud Migration Services, Storage migration to Azure, SQL Server Azure migration, SAP migration to Azure, Application migration Azure, Retail cloud migration, Microsoft Gold Cloud Partner, Azure cloud optimization, Lift and shift Azure migration">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Azure Cloud Migration Services: Modernize Retail Legacy Systems | CCIT">
+    <meta property="og:description" content="Transform your retail operations with CCIT's Azure Cloud Migration Services. Achieve 50% faster migrations and 20% cost savings.">
+    <meta property="og:type" content="website">
+    
+    <!-- Twitter Card Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Azure Cloud Migration Services: Modernize Retail Legacy Systems | CCIT">
+    <meta name="twitter:description" content="Transform your retail operations with CCIT's Azure Cloud Migration Services. Achieve 50% faster migrations and 20% cost savings.">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "CocoonIT Services (CCIT)",
+        "alternateName": "CCIT Cloud Solutions",
+        "url": "https://cocoonitservices.com",
+        "description": "Microsoft Gold Cloud Solutions Partner specializing in Azure Cloud Migration Services for retail organizations",
+        "award": "Microsoft Gold Cloud Solutions Partner"
+    }
+    </script>
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "serviceType": "Azure Cloud Migration Services",
+        "provider": {
+            "@type": "Organization",
+            "name": "CocoonIT Services (CCIT)",
+            "awardName": "Microsoft Gold Cloud Solutions Partner"
+        },
+        "areaServed": "Global",
+        "audience": {
+            "@type": "Audience",
+            "audienceType": "Retail Industry CTOs and CIOs"
+        },
+        "offers": {
+            "@type": "Offer",
+            "description": "End-to-end Azure cloud migration services including Storage, SQL Server, SAP, and Application migration"
+        }
+    }
+    </script>
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "How long does Azure cloud migration take for retail systems?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Timeline depends on complexity: small setups (2-4 weeks), mid-sized (2-3 months), enterprise SAP systems (4-6 months). Our proven framework accelerates this by 50%, and we work around peak retail seasons to minimize disruption."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What does Azure cloud migration cost for retail?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Costs vary: $50K-$500K+ based on scope. We achieve 20% savings via optimization. Use Azure Pricing Calculator for estimates; our business case shows clear ROI."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Will migrating to Azure disrupt my retail operations?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "We use phased migration, off-peak scheduling, and rollback plans to ensure minimal disruption. Most migrations achieve 99.9% uptime. Critical systems like POS stay operational throughout."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How do I choose between lift-and-shift and refactoring for my retail apps?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Lift-and-shift is faster for stable legacy apps needing quick cloud benefits. Refactor/replatform suits apps requiring modernization for cloud-native features (auto-scaling, AI). We assess your apps and recommend the best fit based on ROI and business goals."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is Azure compliant for retail (PCI-DSS, GDPR)?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. Azure is PCI-DSS Level 1 certified and GDPR-compliant. We configure your environment to meet retail compliance standards and provide audit-ready documentation."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What post-migration support do you provide?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "We offer Azure cloud optimization, security, ongoing management, and 24/7 monitoring. Our retainer model includes cost optimization, performance tuning, and compliance updates to ensure your retail operations run smoothly."
+                }
+            }
+        ]
+    }
+    </script>
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "Azure Cloud Migration Process for Retail",
+        "description": "Four-phase proven methodology for migrating retail systems to Azure cloud",
+        "step": [
+            {
+                "@type": "HowToStep",
+                "position": 1,
+                "name": "Assessment",
+                "text": "Comprehensive cloud readiness assessment identifying quick wins, dependencies, and migration priorities for your retail systems."
+            },
+            {
+                "@type": "HowToStep",
+                "position": 2,
+                "name": "Migrate",
+                "text": "Execute migration using lift-and-shift or refactor strategies with Azure Migrate tools, ensuring minimal downtime and data integrity."
+            },
+            {
+                "@type": "HowToStep",
+                "position": 3,
+                "name": "Optimize",
+                "text": "Streamline cloud resources, implement governance, and enhance performance to maximize ROI and operational efficiency."
+            },
+            {
+                "@type": "HowToStep",
+                "position": 4,
+                "name": "Secure & Manage",
+                "text": "Deploy Azure security services, compliance monitoring, and ongoing management to protect and maintain your retail infrastructure."
+            }
+        ]
+    }
+    </script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #fff;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(rgba(30, 58, 138, 0.95), rgba(30, 58, 138, 0.95)), 
+                        url('https://images.unsplash.com/photo-1667984390538-3dea7a3fe33d?w=1920') center/cover;
+            color: white;
+            padding: 5rem 0;
+            position: relative;
+        }
+
+        .hero-content {
+            max-width: 900px;
+        }
+
+        .hero-section h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+
+        .hero-section p {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            color: #bfdbfe;
+        }
+
+        .hero-section .highlight {
+            color: #fbbf24;
+            font-weight: 700;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 1rem 2rem;
+            font-size: 1.125rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 0.5rem;
+            transition: all 0.3s;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background: #fbbf24;
+            color: #1e3a8a;
+            box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+        }
+
+        .btn-primary:hover {
+            background: #fcd34d;
+            transform: translateY(-2px);
+            box-shadow: 0 20px 25px rgba(0,0,0,0.15);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            background: white;
+            color: #1e3a8a;
+        }
+
+        /* Problem Section */
+        .problem-section {
+            padding: 5rem 0;
+            background: #f9fafb;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 3rem;
+        }
+
+        .section-header h2 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            color: #111827;
+        }
+
+        .section-header p {
+            font-size: 1.25rem;
+            color: #6b7280;
+        }
+
+        .problem-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .problem-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 0.75rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            border-left: 4px solid #ef4444;
+        }
+
+        .problem-card h3 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+            color: #111827;
+        }
+
+        .problem-card p {
+            color: #374151;
+        }
+
+        .transition-text {
+            text-align: center;
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #1f2937;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        /* Solution Section */
+        .solution-section {
+            padding: 5rem 0;
+            background: white;
+        }
+
+        .solution-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .solution-image img {
+            width: 100%;
+            border-radius: 0.75rem;
+            box-shadow: 0 20px 25px rgba(0,0,0,0.15);
+        }
+
+        .solution-points {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .solution-point {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .solution-icon {
+            background: #dbeafe;
+            padding: 0.75rem;
+            border-radius: 0.5rem;
+            flex-shrink: 0;
+        }
+
+        .solution-icon svg {
+            width: 24px;
+            height: 24px;
+            color: #2563eb;
+        }
+
+        .solution-point h3 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: #111827;
+        }
+
+        .solution-point p {
+            color: #374151;
+        }
+
+        /* Services Section */
+        .services-section {
+            padding: 5rem 0;
+            background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .service-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 0.75rem;
+            box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+        }
+
+        .service-card:hover {
+            box-shadow: 0 20px 25px rgba(0,0,0,0.15);
+            transform: translateY(-5px);
+        }
+
+        .service-icon {
+            background: #2563eb;
+            color: white;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            display: inline-block;
+            margin-bottom: 1rem;
+        }
+
+        .service-icon svg {
+            width: 32px;
+            height: 32px;
+        }
+
+        .service-card h3 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+            color: #111827;
+        }
+
+        .service-card p {
+            color: #374151;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        /* Differentiators Section */
+        .differentiators-section {
+            padding: 5rem 0;
+            background: white;
+        }
+
+        .diff-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .diff-card {
+            background: linear-gradient(135deg, #eff6ff 0%, white 100%);
+            padding: 2rem;
+            border-radius: 0.75rem;
+            border: 2px solid #dbeafe;
+            transition: all 0.3s;
+        }
+
+        .diff-card:hover {
+            border-color: #93c5fd;
+            transform: translateY(-3px);
+        }
+
+        .diff-header {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+        }
+
+        .diff-header svg {
+            width: 32px;
+            height: 32px;
+            color: #2563eb;
+        }
+
+        .diff-card h3 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #111827;
+        }
+
+        .diff-card p {
+            color: #374151;
+        }
+
+        /* Social Proof Section */
+        .social-proof-section {
+            padding: 5rem 0;
+            background: #111827;
+            color: white;
+        }
+
+        .social-proof-section .section-header h2,
+        .social-proof-section .section-header p {
+            color: white;
+        }
+
+        .social-proof-section .section-header p {
+            color: #d1d5db;
+        }
+
+        .case-studies-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .case-study-card {
+            background: #1f2937;
+            padding: 2rem;
+            border-radius: 0.75rem;
+            border-left: 4px solid #fbbf24;
+        }
+
+        .case-study-card.blue-accent {
+            border-left-color: #60a5fa;
+        }
+
+        .case-study-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .metric-badge {
+            background: #fbbf24;
+            color: #111827;
+            font-weight: 700;
+            font-size: 1.5rem;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .metric-badge.blue {
+            background: #60a5fa;
+        }
+
+        .case-study-card h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .case-study-card p {
+            color: #d1d5db;
+            margin-bottom: 1rem;
+        }
+
+        .case-study-result {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: #fbbf24;
+            font-weight: 600;
+        }
+
+        .case-study-result.blue {
+            color: #60a5fa;
+        }
+
+        .case-study-result svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        .partner-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 1rem;
+            background: #1f2937;
+            padding: 1.5rem 2rem;
+            border-radius: 0.5rem;
+        }
+
+        .partner-badge svg {
+            width: 40px;
+            height: 40px;
+            color: #fbbf24;
+        }
+
+        .partner-badge-text {
+            text-align: left;
+        }
+
+        .partner-badge-text p:first-child {
+            font-size: 0.875rem;
+            color: #9ca3af;
+        }
+
+        .partner-badge-text p:last-child {
+            font-size: 1.25rem;
+            font-weight: 700;
+        }
+
+        /* Process Section */
+        .process-section {
+            padding: 5rem 0;
+            background: white;
+        }
+
+        .process-steps {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            max-width: 1000px;
+            margin: 0 auto 3rem;
+        }
+
+        .process-step {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+            background: linear-gradient(135deg, #eff6ff 0%, white 100%);
+            padding: 2rem;
+            border-radius: 0.75rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+        }
+
+        .process-step:hover {
+            box-shadow: 0 10px 15px rgba(0,0,0,0.15);
+        }
+
+        .process-number {
+            background: #2563eb;
+            color: white;
+            font-weight: 700;
+            font-size: 2rem;
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .process-content h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+            color: #111827;
+        }
+
+        .process-content p {
+            font-size: 1.125rem;
+            color: #374151;
+        }
+
+        .process-cta {
+            text-align: center;
+        }
+
+        .process-cta p {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #1f2937;
+            margin-bottom: 1.5rem;
+        }
+
+        /* FAQ Section */
+        .faq-section {
+            padding: 5rem 0;
+            background: #f9fafb;
+        }
+
+        .faq-list {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .faq-item {
+            background: white;
+            border-radius: 0.75rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .faq-question {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1.5rem;
+            background: white;
+            border: none;
+            cursor: pointer;
+            text-align: left;
+            transition: background 0.2s;
+            font-size: 1rem;
+        }
+
+        .faq-question:hover {
+            background: #f9fafb;
+        }
+
+        .faq-question h3 {
+            font-size: 1.125rem;
+            font-weight: 700;
+            color: #111827;
+            padding-right: 1rem;
+            margin: 0;
+        }
+
+        .faq-icon {
+            flex-shrink: 0;
+            color: #2563eb;
+        }
+
+        .faq-icon svg {
+            width: 24px;
+            height: 24px;
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .faq-answer.active {
+            max-height: 500px;
+        }
+
+        .faq-answer-content {
+            padding: 0 1.5rem 1.5rem;
+            color: #374151;
+            line-height: 1.75;
+        }
+
+        .faq-answer-content strong {
+            font-weight: 600;
+        }
+
+        /* Final CTA Section */
+        .final-cta-section {
+            padding: 6rem 0;
+            background: linear-gradient(rgba(30, 58, 138, 0.92), rgba(30, 58, 138, 0.92)), 
+                        url('https://images.pexels.com/photos/5203849/pexels-photo-5203849.jpeg?w=1920') center/cover;
+            color: white;
+            text-align: center;
+        }
+
+        .final-cta-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .final-cta-section h2 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+        }
+
+        .final-cta-section .subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #bfdbfe;
+        }
+
+        .final-cta-section .description {
+            font-size: 1.25rem;
+            margin-bottom: 2.5rem;
+            color: #93c5fd;
+            font-weight: 600;
+        }
+
+        .final-cta-section .highlight {
+            color: #fcd34d;
+        }
+
+        .final-cta-section .note {
+            margin-top: 2rem;
+            color: #93c5fd;
+            font-size: 0.875rem;
+        }
+
+        /* Footer */
+        .footer {
+            padding: 2rem 0;
+            background: #111827;
+            color: #9ca3af;
+            text-align: center;
+        }
+
+        .footer p {
+            font-size: 0.875rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-section h1 {
+                font-size: 2rem;
+            }
+
+            .hero-section p {
+                font-size: 1.125rem;
+            }
+
+            .section-header h2 {
+                font-size: 2rem;
+            }
+
+            .solution-grid,
+            .case-studies-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .process-step {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+
+            .final-cta-section h2 {
+                font-size: 2rem;
+            }
+        }
+
+        /* Icons Inline SVG */
+        .icon-check {
+            width: 24px;
+            height: 24px;
+            color: #2563eb;
+        }
+
+        .icon-arrow-right {
+            width: 20px;
+            height: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Azure Cloud Migration Services: Modernize Retail Legacy Systems Fast</h1>
+                <p>
+                    Unlock agility and accelerate innovation in your retail operations with our end-to-end Azure migration. 
+                    We specialize in seamless migration of storage, SQL Server, and SAP to Azure, delivering 
+                    <span class="highlight">50% faster migrations and 20% cost savings</span> through our proven, business-focused framework.
+                </p>
+                <div class="cta-buttons">
+                    <a href="https://cocoonitservices.com/book-a-call/" class="btn btn-primary">
+                        Talk to Our Azure Experts
+                        <i data-lucide="arrow-right" class="icon-arrow-right"></i>
+                    </a>
+                    <a href="https://cocoonitservices.com/book-a-call/" class="btn btn-secondary">
+                        Get Free Assessment
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="problem-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Retail Leaders Face Cloud Migration Challenges</h2>
+                <p>Legacy systems and fragmented infrastructure are holding back your retail innovation</p>
+            </div>
+
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <h3>Omnichannel Integration Issues</h3>
+                    <p>Disconnected systems prevent seamless customer experiences across online, mobile, and in-store channels, losing competitive advantage.</p>
+                </div>
+                <div class="problem-card">
+                    <h3>Legacy System Constraints</h3>
+                    <p>Outdated infrastructure limits scalability, increases maintenance costs, and blocks adoption of AI-driven personalization and analytics.</p>
+                </div>
+                <div class="problem-card">
+                    <h3>Supply Chain Visibility Gaps</h3>
+                    <p>Lack of real-time data integration across suppliers, warehouses, and stores leads to stockouts, overstocking, and operational inefficiencies.</p>
+                </div>
+                <div class="problem-card">
+                    <h3>Security & Compliance Concerns</h3>
+                    <p>Meeting PCI-DSS, GDPR, and other retail compliance standards becomes increasingly difficult with aging on-premises infrastructure.</p>
+                </div>
+            </div>
+
+            <div class="transition-text">
+                <p>These challenges directly impact your ability to innovate and compete. Our Azure Cloud Migration Services are specifically designed to overcome these hurdles and unlock your retail potential.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="solution-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Proven Azure Cloud Migration Solves Retail Pain Points</h2>
+                <p>End-to-end migration services designed specifically for the retail industry</p>
+            </div>
+
+            <div class="solution-grid">
+                <div class="solution-image">
+                    <img src="https://images.pexels.com/photos/1367274/pexels-photo-1367274.jpeg?w=800" alt="Successful Azure cloud migration team">
+                </div>
+                <div class="solution-points">
+                    <div class="solution-point">
+                        <div class="solution-icon">
+                            <i data-lucide="check" class="icon-check"></i>
+                        </div>
+                        <div>
+                            <h3>Cloud Readiness Assessment with Quick Wins</h3>
+                            <p>Identify immediate opportunities and prioritize migration for maximum business impact.</p>
+                        </div>
+                    </div>
+                    <div class="solution-point">
+                        <div class="solution-icon">
+                            <i data-lucide="check" class="icon-check"></i>
+                        </div>
+                        <div>
+                            <h3>Flexible Migration Strategies</h3>
+                            <p>Choose from lift-and-shift or refactor approaches based on your retail applications' needs and ROI.</p>
+                        </div>
+                    </div>
+                    <div class="solution-point">
+                        <div class="solution-icon">
+                            <i data-lucide="check" class="icon-check"></i>
+                        </div>
+                        <div>
+                            <h3>Deep Retail Domain Knowledge</h3>
+                            <p>Understanding omnichannel integration, supply chain logistics, and point-of-sale systems nuances.</p>
+                        </div>
+                    </div>
+                    <div class="solution-point">
+                        <div class="solution-icon">
+                            <i data-lucide="check" class="icon-check"></i>
+                        </div>
+                        <div>
+                            <h3>Post-Migration Optimization & Compliance</h3>
+                            <p>Ensure security, cost efficiency, and PCI-DSS/GDPR compliance after migration.</p>
+                        </div>
+                    </div>
+                    <div class="solution-point">
+                        <div class="solution-icon">
+                            <i data-lucide="check" class="icon-check"></i>
+                        </div>
+                        <div>
+                            <h3>50% Faster & 20% More Cost-Effective</h3>
+                            <p>Business-focused methods delivering accelerated timelines and significant cost savings.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Comprehensive Azure Migration Services</h2>
+                <p>Our flexible engagement models – <strong>project-based for focused initiatives and retainer-based for ongoing support</strong> – ensure all your Azure migration and optimization needs for retail are comprehensively met.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i data-lucide="database"></i>
+                    </div>
+                    <h3>Storage Migration to Azure</h3>
+                    <p>Seamlessly transfer your retail data, product catalogs, and customer information to Azure Storage with zero data loss.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i data-lucide="server"></i>
+                    </div>
+                    <h3>SQL Server Azure Migration</h3>
+                    <p>Migrate your retail databases to Azure SQL with minimal downtime. Ensure transaction continuity and data integrity.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i data-lucide="cloud"></i>
+                    </div>
+                    <h3>SAP Migration to Azure</h3>
+                    <p>Move mission-critical SAP systems to Azure with certified expertise. Maintain performance while gaining cloud scalability.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i data-lucide="zap"></i>
+                    </div>
+                    <h3>Application Migration Azure</h3>
+                    <p>Choose from rehost (lift & shift), refactor, replatform, or rearchitect strategies tailored to your retail applications.</p>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <a href="https://cocoonitservices.com/book-a-call/" class="btn btn-primary">
+                    Discuss Your Migration Needs
+                    <i data-lucide="arrow-right" class="icon-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Differentiators Section -->
+    <section class="differentiators-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose CocoonIT Services for Azure Cloud Migration?</h2>
+                <p>Proven expertise, retail-focused approach, and measurable results</p>
+            </div>
+
+            <div class="diff-grid">
+                <div class="diff-card">
+                    <div class="diff-header">
+                        <i data-lucide="award"></i>
+                        <h3>Microsoft Gold Cloud Solutions Partner</h3>
+                    </div>
+                    <p>Certified expertise in Azure migrations with proven track record</p>
+                </div>
+                <div class="diff-card">
+                    <div class="diff-header">
+                        <i data-lucide="award"></i>
+                        <h3>Retail Domain Knowledge</h3>
+                    </div>
+                    <p>Deep understanding of omnichannel, supply chain, and POS systems</p>
+                </div>
+                <div class="diff-card">
+                    <div class="diff-header">
+                        <i data-lucide="award"></i>
+                        <h3>50% Faster Migrations</h3>
+                    </div>
+                    <p>Proven framework accelerates your cloud journey significantly</p>
+                </div>
+                <div class="diff-card">
+                    <div class="diff-header">
+                        <i data-lucide="award"></i>
+                        <h3>20% Cost Savings</h3>
+                    </div>
+                    <p>Advanced optimization strategies reduce operational costs</p>
+                </div>
+                <div class="diff-card">
+                    <div class="diff-header">
+                        <i data-lucide="award"></i>
+                        <h3>24/7 Support & Monitoring</h3>
+                    </div>
+                    <p>Round-the-clock assistance ensuring seamless operations</p>
+                </div>
+                <div class="diff-card">
+                    <div class="diff-header">
+                        <i data-lucide="award"></i>
+                        <h3>End-to-End Service</h3>
+                    </div>
+                    <p>From assessment to optimization, we handle everything</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Section -->
+    <section class="social-proof-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Trusted by Retail Leaders Worldwide</h2>
+                <p>Delivering measurable results for enterprise retail organizations</p>
+            </div>
+
+            <div class="case-studies-grid">
+                <div class="case-study-card">
+                    <div class="case-study-header">
+                        <div class="metric-badge">50%</div>
+                        <h3>Faster Omnichannel Integration</h3>
+                    </div>
+                    <p>North American retailer achieved 50% faster omnichannel integration, leading to improved customer personalization and increased ROI.</p>
+                    <div class="case-study-result">
+                        <i data-lucide="check"></i>
+                        <span>Improved Customer Personalization</span>
+                    </div>
+                </div>
+
+                <div class="case-study-card blue-accent">
+                    <div class="case-study-header">
+                        <div class="metric-badge blue">0</div>
+                        <h3>Zero Downtime SAP Migration</h3>
+                    </div>
+                    <p>Global retail chain SAP to Azure migration achieving zero downtime, a 30% efficiency gain, and enhanced supply chain visibility.</p>
+                    <div class="case-study-result blue">
+                        <i data-lucide="check"></i>
+                        <span>30% Efficiency Improvement</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <div class="partner-badge">
+                    <i data-lucide="award"></i>
+                    <div class="partner-badge-text">
+                        <p>Certified Partner</p>
+                        <p>Microsoft Gold Cloud Solutions Partner</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Azure Migration Process: Simple & Proven</h2>
+                <p>A structured four-phase approach ensuring seamless cloud transformation</p>
+            </div>
+
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="process-number">01</div>
+                    <div class="process-content">
+                        <h3>Assessment</h3>
+                        <p>Comprehensive cloud readiness assessment identifying quick wins, dependencies, and migration priorities for your retail systems.</p>
+                    </div>
+                </div>
+
+                <div class="process-step">
+                    <div class="process-number">02</div>
+                    <div class="process-content">
+                        <h3>Migrate</h3>
+                        <p>Execute migration using lift-and-shift or refactor strategies with Azure Migrate tools, ensuring minimal downtime and data integrity.</p>
+                    </div>
+                </div>
+
+                <div class="process-step">
+                    <div class="process-number">03</div>
+                    <div class="process-content">
+                        <h3>Optimize</h3>
+                        <p>Streamline cloud resources, implement governance, and enhance performance to maximize ROI and operational efficiency.</p>
+                    </div>
+                </div>
+
+                <div class="process-step">
+                    <div class="process-number">04</div>
+                    <div class="process-content">
+                        <h3>Secure & Manage</h3>
+                        <p>Deploy Azure security services, compliance monitoring, and ongoing management to protect and maintain your retail infrastructure.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="process-cta">
+                <p>Ready to see how this process works for your retail business?</p>
+                <a href="https://cocoonitservices.com/book-a-call/" class="btn btn-primary">
+                    Schedule a Consultation
+                    <i data-lucide="arrow-right" class="icon-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions about Azure Cloud Migration Services</h2>
+                <p>Get answers to common questions about migrating your retail systems to Azure</p>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <h3>Q: How long does Azure cloud migration take for retail systems?</h3>
+                        <span class="faq-icon">
+                            <i data-lucide="chevron-down"></i>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p><strong>A:</strong> Timeline depends on complexity: small setups (2-4 weeks), mid-sized (2-3 months), enterprise SAP systems (4-6 months). Our proven framework accelerates this by 50%, and we work around peak retail seasons to minimize disruption.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <h3>Q: What does Azure cloud migration cost for retail?</h3>
+                        <span class="faq-icon">
+                            <i data-lucide="chevron-down"></i>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p><strong>A:</strong> Costs vary: $50K-$500K+ based on scope. We achieve 20% savings via optimization. Use Azure Pricing Calculator for estimates; our business case shows clear ROI.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <h3>Q: Will migrating to Azure disrupt my retail operations?</h3>
+                        <span class="faq-icon">
+                            <i data-lucide="chevron-down"></i>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p><strong>A:</strong> We use phased migration, off-peak scheduling, and rollback plans to ensure minimal disruption. Most migrations achieve 99.9% uptime. Critical systems like POS stay operational throughout.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <h3>Q: How do I choose between lift-and-shift and refactoring for my retail apps?</h3>
+                        <span class="faq-icon">
+                            <i data-lucide="chevron-down"></i>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p><strong>A:</strong> Lift-and-shift is faster for stable legacy apps needing quick cloud benefits. Refactor/replatform suits apps requiring modernization for cloud-native features (auto-scaling, AI). We assess your apps and recommend the best fit based on ROI and business goals.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <h3>Q: Is Azure compliant for retail (PCI-DSS, GDPR)?</h3>
+                        <span class="faq-icon">
+                            <i data-lucide="chevron-down"></i>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p><strong>A:</strong> Yes. Azure is PCI-DSS Level 1 certified and GDPR-compliant. We configure your environment to meet retail compliance standards and provide audit-ready documentation.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <h3>Q: What post-migration support do you provide?</h3>
+                        <span class="faq-icon">
+                            <i data-lucide="chevron-down"></i>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p><strong>A:</strong> We offer Azure cloud optimization, security, ongoing management, and 24/7 monitoring. Our retainer model includes cost optimization, performance tuning, and compliance updates to ensure your retail operations run smoothly.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="final-cta-section">
+        <div class="container">
+            <div class="final-cta-content">
+                <h2>Ready to Accelerate Your Retail Cloud Journey?</h2>
+                <p class="subtitle">Stop letting legacy systems hinder your retail growth.</p>
+                <p class="description">
+                    Get your <span class="highlight">FREE cloud readiness assessment</span> and custom business case from our Azure experts. 
+                    Discover how to achieve <span class="highlight">50% faster migrations and 20% cost savings</span>.
+                </p>
+                <div class="cta-buttons" style="justify-content: center;">
+                    <a href="https://cocoonitservices.com/book-a-call/" class="btn btn-primary">
+                        Talk to Our Azure Experts
+                        <i data-lucide="arrow-right" class="icon-arrow-right"></i>
+                    </a>
+                </div>
+                <p class="note">Join leading retail organizations who have successfully transformed their infrastructure with CocoonIT Services</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="current-year"></span> CocoonIT Services (CCIT). Microsoft Gold Cloud Solutions Partner. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Set current year
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // FAQ Toggle functionality
+        function toggleFaq(button) {
+            const faqItem = button.parentElement;
+            const answer = faqItem.querySelector('.faq-answer');
+            const icon = button.querySelector('.faq-icon i');
+            const isActive = answer.classList.contains('active');
+
+            // Close all FAQs
+            document.querySelectorAll('.faq-answer').forEach(item => {
+                item.classList.remove('active');
+            });
+            document.querySelectorAll('.faq-icon i').forEach(iconElement => {
+                iconElement.setAttribute('data-lucide', 'chevron-down');
+            });
+
+            // Open clicked FAQ if it wasn't active
+            if (!isActive) {
+                answer.classList.add('active');
+                icon.setAttribute('data-lucide', 'chevron-up');
+            }
+
+            // Reinitialize icons
+            lucide.createIcons();
+        }
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
